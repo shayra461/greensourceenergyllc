@@ -169,32 +169,37 @@ img {
 }
 
 /* Header */
-header {
-    position: fixed;
-    top: 0;
-    width: 100%;
-    padding: 20px 5%;
+#main-header {
     display: flex;
     justify-content: space-between;
     align-items: center;
-    background: rgba(10, 10, 10, 0.85);
-    /* Slightly darker for better contrast */
-    backdrop-filter: blur(15px);
+    padding: 20px 40px;
+    position: fixed;
+    top: 0;
+    left: 0;
+    width: 100%;
     z-index: 1000;
-    border-bottom: 1px solid var(--glass-border);
-    transition: var(--transition);
+    background-color: transparent;
+    /* Initially transparent */
+    transition: background-color 0.3s ease, padding 0.3s ease;
 }
 
-header.scrolled {
-    padding: 15px 5%;
-    background: rgba(5, 5, 5, 0.95);
-    border-bottom: 1px solid rgba(102, 255, 0, 0.2);
-    /* Neon hint on scroll */
+#main-header.scrolled {
+    background-color: rgba(10, 10, 10, 0.95);
+    padding: 15px 40px;
+    backdrop-filter: blur(10px);
+    box-shadow: 0 4px 20px rgba(0, 0, 0, 0.5);
+    border-bottom: 1px solid var(--glass-border);
+}
+
+.logo a {
+    display: block;
 }
 
 .logo img {
-    height: 90px;
-    /* Increased from 50px */
+    height: 80px;
+    /* Increased size */
+    width: auto;
     transition: var(--transition);
 }
 
